@@ -1,19 +1,27 @@
-# Belegbox Test Beta 0.7.1
+# Belegbox Test Beta 0.7.2
 
-Zusätzliche Android-Testinstallation. **Alte Belegbox behalten, keine App-Daten löschen.**
-Name: Belegbox Test Beta. Version 0.7.1-testbeta.1, Build 1.
-Paket: de.dnh24.belegbox.testbeta. Android ab 7.0 / ARM64.
+Update der Test Beta 0.7.1: **nichts deinstallieren, keine App-Daten löschen.**
+Paket de.dnh24.belegbox.testbeta, Version 0.7.2-testbeta.1, Build 2.
+Gleicher Test-Beta-Signierschlüssel, Android ab 7.0 / ARM64.
+Die andere ursprüngliche Belegbox bleibt separat erhalten.
 
-Die Test Beta ist eine Rekonstruktion aus dem vorhandenen Flutter-Stand 0.5.2
-und geprüften Folgeänderungen, kein wiedergefundener Originalquellstand 0.7.0.
-Sie beginnt ohne die lokalen Daten der anderen App. Bestehende Belege über
-Ablage mit BBX/JSON beziehungsweise NAS einlesen und sorgfältig prüfen.
+## NAS anmelden und Unterordner wählen
 
-110 automatisierte Tests bestanden, Codeanalyse ohne Probleme, Release-Signatur
-geprüft. Echte Geräteinstallation, Kamera, persönliches ChatGPT-Konto, konkrete
-NAS und alte Sicherungen müssen auf dem Nutzergerät zusätzlich geprüft werden.
-Erst mit wenigen künstlichen Belegen und einem separaten NAS-Testordner testen.
+1. Vollständige funktionierende HTTPS-Adresse übernehmen, beispielsweise
+   `https://nas.example/belege/`. Vorhandene URL-Pfade gehören dazu.
+   Es wird kein Port ergänzt. Explizite Sonderports nur verwenden, wenn sie
+   tatsächlich Teil der funktionierenden Adresse sind.
+2. Benutzername und Passwort eingeben, **Verbinden und Ordner laden**.
+3. Freigabe und Unterordner im Dropdown wählen.
+4. **Verbindung und Zielordner speichern**.
 
-APK und ZIP mit Anleitung, AGB-Entwurf und Testergebnis sind hier enthalten.
-Quellcode und private Signiersicherung werden getrennt bereitgestellt und sind
-nicht Teil dieses öffentlichen Downloadzweigs.
+Reverse-Proxy-Präfixe in DAV-Ordnerantworten werden sicher auf die eingegebene
+externe Adresse abgebildet. Netzwerkfehler erscheinen verständlich.
+
+119 automatisierte Tests und Codeanalyse bestanden. APK direkt aus separat
+entpacktem Quellcodepaket gebaut und Signatur/Paket/Version geprüft.
+Die persönliche NAS und das konkrete Nutzergerät wurden nicht mit diesen
+Zugangsdaten getestet. Die Anwendung benötigt tatsächliche Ordner-/Listenrechte.
+
+APK, alternative ZIP, AGB-Entwurf und Testergebnis liegen in diesem Downloadzweig.
+Quellcode und private Signiersicherung werden getrennt bereitgestellt.
